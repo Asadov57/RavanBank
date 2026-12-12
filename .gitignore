@@ -1,0 +1,15 @@
+target/
+.idea/
+.vscode/
+scratch/
+.env
+.env.*
+*.env
+!.env.example
+application-local.yml
+application-local.properties
+*.iml
+*.log
+*.class
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
